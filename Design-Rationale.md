@@ -34,10 +34,29 @@
 * **Interoperability**
 * **Standardization**
 
+
 # Protocol
 ## Primitives
+* **Accounting**
+ * **Addresses**
+ * **Currencies**
+ * **Transactions**
+* **Cryptography**
+ * **Hashes**
+ * **Signatures**
+ * **Puzzles**
+* **Configuration**
+ * **Statements**
+
 ## Structures
+* **Transactions Blocks**
+* **Hash Pointers**
+* **Merkle Trees**
+
 ## Algorithms
+* **Clearing**
+* **Bundling**
+* **Auditing**
 
 # Architecture
 ## Messaging
