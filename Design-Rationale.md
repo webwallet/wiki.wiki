@@ -1,6 +1,12 @@
+# Overview
+## Context
+* **Bitcoin Blockchain**
+* **World Wide Web**
+* **Fiat Currencies**
+
 ## Philosophy
-* **Ubiquity**
-* **Open Access**
+* **Open**
+* **Ubiquitous**
 * **Permissionless**
 
 ## Principles
@@ -18,7 +24,22 @@
 * **Source Traceability**
 * **Supply Transparency**
 
+## Choices
+* **IOU Clearing**
+* **URL Naming**
+* **JWS Format**
+
 ## Goals
 * **Decentralization**
 * **Interoperability**
 * **Standardization**
+
+# Protocol
+## Primitives
+## Structures
+## Algorithms
+
+# Architecture
+## Messaging
+## Modularity
+## Loose Coupling
