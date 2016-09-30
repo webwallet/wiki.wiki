@@ -49,9 +49,9 @@
  * **Statements**
 
 ## Structures
-* **Transactions Blocks**
 * **Hash Pointers**
 * **Merkle Trees**
+* **Blocks Chains**
 
 ## Algorithms
 * **Clearing**
