@@ -51,7 +51,7 @@
 ## Structures
 * **Hash Pointers**
 * **Merkle Trees**
-* **Blocks Chains**
+* **Block Chains**
 
 ## Algorithms
 * **Clearing**
