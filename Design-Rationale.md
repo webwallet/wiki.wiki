@@ -4,9 +4,9 @@
  * **URLs**
  * **HTTP**
  * **REST**
-* **Online Payments**
- * **Credit Cards**
- * **.**
+* **Web Payments**
+ * **402**
+ * **W3C**
  * **.**
 * **Bitcoin Blockchain**
  * **Double-spending**
