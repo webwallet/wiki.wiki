@@ -6,12 +6,12 @@
  * **REST**
 * **Online Payments**
  * **Credit Cards**
- * **Shopping Carts**
- * **Microtransactions**
+ * **.**
+ * **.**
 * **Bitcoin Blockchain**
  * **Double-spending**
- * **Consensus Rules**
  * **Proof-of-work**
+ * **Consensus**
 
 ## Philosophy
 * **Open**
