@@ -1,8 +1,17 @@
 # Overview
 ## Context
-* **Bitcoin Blockchain**
 * **World Wide Web**
-* **Fiat Currencies**
+ * **URLs**
+ * **HTTP**
+ * **REST**
+* **Online Payments**
+ * **Credit Cards**
+ * **Shopping Carts**
+ * **Microtransactions**
+* **Bitcoin Blockchain**
+ * **Double-spending**
+ * **Consensus Rules**
+ * **Proof-of-work**
 
 ## Philosophy
 * **Open**
