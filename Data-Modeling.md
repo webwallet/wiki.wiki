@@ -20,7 +20,7 @@
 }
 ```
 
-## Transactions
+## Transaction Records
 
 ```js
 {
@@ -55,7 +55,7 @@
 {
   "_tx": 0, // count
   "adr": "address",
-  "adr": "amount",
+  "amt": "amount",
   "bal": "balance",
   "cur": "currency",
   "lim": {
