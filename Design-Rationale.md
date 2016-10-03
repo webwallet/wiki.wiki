@@ -5,9 +5,10 @@
  * **HTTP**
  * **REST**
 * **Web Payments**
- * **402**
- * **W3C**
- * **.**
+ * **402**:
+[402 Payment Required](https://www.w3.org/Protocols/rfc2616/rfc2616-sec10.html) (reserved for future use).
+ * **W3C**:
+[Web Payments at the World Wide Web Consortium](https://www.w3.org/Payments/).
 * **Bitcoin Blockchain**
  * **Double-spending**
  * **Proof-of-work**
