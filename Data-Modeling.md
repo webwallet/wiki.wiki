@@ -2,7 +2,7 @@
 
 ```js
 {
-  "hash" {...},
+  "hash": {...},
   "data": {
     "iss": "issued-in",  // issuer domain
     "sub": "subject",    // issuer address
@@ -24,7 +24,7 @@
 
 ```js
 {
-  "hash" {...},
+  "hash": {...},
   "data": {
     "amounts": {
       "currencyCode": "transactedAmount"
@@ -65,6 +65,6 @@
   "pre": {
     "idx": "output-index",
     "txn": "previous-transaction"
-  },
+  }
 }
 ```
