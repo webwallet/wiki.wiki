@@ -2,7 +2,7 @@
 
 WebWallet uses JSON-based data structures to represent transactions requests and records, along with cryptographic hashes and digital signatures to secure them. It borrows some structures and naming conventions from the JavaScript Object Signing and Encryption specifications ([JWS](https://tools.ietf.org/html/rfc7515), [JWT](https://tools.ietf.org/html/rfc7519)), but it does not comply with the standards.
 
-Record integrity is accomplished by including a **hash** of the record **data** in tamper-evident data structures along with other hashes. Message authenticity is verified by checking that the signatures on the **hash** of the **data** listed in **sigs** are valid. Unsecured metadata can be added to the **meta** property without affecting the integrity of the record.
+Record integrity is accomplished by including a **hash** of the record **data** in tamper-evident data structures along with other hashes. Message authenticity is verified by checking that the signatures on the **hash** of the **data** listed in **sigs** are valid. Unsecured metadata can be added to the **meta** property without affecting the integrity of a record.
 
 ```js
 {
@@ -23,7 +23,7 @@ Record integrity is accomplished by including a **hash** of the record **data** 
       "sig": "signature-value",     // "3045..."
       "key": "public-key-value",    // "03C7..."
       "kid": "public-key-index",    // used with 'wid'
-      "wid": "wallet-address",      // used with 'kid'
+      "wid": "webwallet-address",   // used with 'kid'
       "uri": "webwallet-domain"     // "webwallet.org"
     }
   ]
@@ -31,7 +31,8 @@ Record integrity is accomplished by including a **hash** of the record **data** 
 ```
 
 #Data Structures
-## Transaction Inputs: IOUs
+## Transactions
+### Transaction Inputs - IOUs
 WebWallet IOUs are **instructions** for transferring currency units in a transaction. The instructions include the domain in which the IOU can be cleared (*iss*), the source (*sub*) and possible destinations of the transaction (*aud*), the transaction amount (*amt*), the currency of the IOU (*cur*) and a nonce for detecting replay attacks (*nce*).
 
 ```js
@@ -54,7 +55,13 @@ WebWallet IOUs are **instructions** for transferring currency units in a transac
 }
 ```
 
-## Transaction Records
+### Transaction Requests
+
+```js
+
+```
+
+### Transaction Records
 
 ```js
 {
@@ -83,7 +90,7 @@ WebWallet IOUs are **instructions** for transferring currency units in a transac
 }
 ```
 
-## Transaction Outputs: Address State
+### Transaction Outputs - Address State
 
 ```js
 {
@@ -102,3 +109,9 @@ WebWallet IOUs are **instructions** for transferring currency units in a transac
   }
 }
 ```
+
+## Statements
+
+## Blocks
+
+## Trees
