@@ -41,6 +41,10 @@
 
 ## Goals
 * **Decentralization**
+ * **Technical**  
+Although the Bitcoin network is organizationally decentralized, it is still **logically centralized**. By contrast, the Web as an information space is both organizationally and **logically decentralized**. WebWallet inherently aims to resemble the latter, so that WebWallet providers can run independently and maintain their own state as any other web application.
+ * **Operational**  
+Bitcoin is a decentralized currency because its transactions are processed without a central authority. However, the issuance of the currency itself is still centralized. WebWallet makes a trade-off to favor **decentralized issuance** over decentralized clearing, just like the web favors decentralized publishing over consensus-driven content curation.
 * **Interoperability**
 * **Standardization**
 
