@@ -1,18 +1,18 @@
 # Overview
 ## Context
 * **World Wide Web**
- * **URLs**
- * **HTTP**
- * **REST**
+ * **URLs** for naming and addressing in an information space.
+ * **HTTP** request-response protocol in a client-server model.
+ * **REST** architectural style and hypermedia controls.
 * **Web Payments**
  * **402**:
 [402 Payment Required](https://www.w3.org/Protocols/rfc2616/rfc2616-sec10.html) (reserved for future use).
  * **W3C**:
 [Web Payments at the World Wide Web Consortium](https://www.w3.org/Payments/).
 * **Bitcoin Blockchain**
- * **Double-spending**
- * **Proof-of-work**
- * **Consensus**
+ * **Double-spending** prevention without a central authority.
+ * **Proof-of-work** for providing security and immutability.
+ * **Consensus** by building on top of the longest valid chain.
 
 ## Philosophy
 * **Open**
