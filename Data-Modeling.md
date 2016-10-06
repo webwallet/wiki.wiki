@@ -99,9 +99,9 @@ WebWallet IOUs are **instructions** for transferring currency units in a transac
   "amt": "amount",
   "bal": "balance",
   "cur": "currency",
-  "cap": {
-    "low": "lower-cap",
-    "upp": "upper-cap"
+  "lim": {
+    "low": "lower-limit",
+    "upp": "upper-limit"
   },
   "pre": {
     "idx": "previous-output-index",
