@@ -7,6 +7,7 @@ WebWallet is an **API specification** for creating currencies on the Web. The sp
 ## Disclaimer
 
 WebWallet is **NOT**:
+- a web-based wallet that holds private keys (despite having a web interface).
 - a blockchain like Ethereum's (though it uses the data structure internally).
 - a cryptocurrency like Bitcoin (but enables the creation of multiple currencies).
 - a payment method like $£€¥₩ Pay/Wallet (but it can be used to build them).
