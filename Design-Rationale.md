@@ -1,5 +1,6 @@
 # Overview
 ## Context
+### Technology
 * **World Wide Web**
  * **URLs** for naming and addressing in an information space.
  * **HTTP** request-response protocol in a client-server model.
@@ -13,6 +14,20 @@
  * **Double-spending** prevention without a central authority.
  * **Proof-of-work** for providing security and immutability.
  * **Consensus** by building on top of the longest valid chain.
+
+### Economics
+* **Debt-based Currency**
+ * **Fiat currency** is mostly [created by commercial banks](http://www.bankofengland.co.uk/publications/Documents/quarterlybulletin/2014/qb14q1prereleasemoneycreation.pdf) making loans.
+ * **Currency equals debt** and would cease to exist if all debts were repaid.
+ * **Fractional reserve lending** expands and contracts the currency supply.
+* **Interest-bearing Credit**
+ * **Opportunity cost** charged on a principal that did not exist before the loan.
+ * **Perpetual inflation** needed to cover the interest not created with the principal.
+ * **The growth imperative** to avoid defaulting on the interest or going bankrupt.
+* **Mutual Credit Systems**
+ * **Negative balances** as debts that cancel out against positive balances.
+ * **On-demand issuance** limited by the caps on negative account balances.
+ * **Self-regulating supply** that expands and contracts with no interest due.
 
 ## Philosophy
 * **Open**
