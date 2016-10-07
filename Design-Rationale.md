@@ -30,9 +30,26 @@
  * **Self-regulating supply** that expands and contracts with no interest due.
 
 ## Philosophy
-* **Open**
-* **Ubiquitous**
+* **Openness**
+ * **Source:** code must be available to be copied, studied, modified, shared and run.
+ * **Access:** raw data and core functionality should be exposed for direct access.
+ * **Publishing:** launching currencies and wallet applications must be royalty-free.
+* **Ubiquity**
+ * **Time:**
+ * **Location:**
+ * **Device:**
 * **Permissionless**
+ * **Issuance:** every issuer must have complete control over the issuance policy.
+ * **Interaction:** sending requests should not require any previous authentication.
+ * **Innovation:** experimenting and building on top should be enabled by default.
+* **Neutrality**
+ * **Origin:**
+ * **Content:**
+ * **Purpose:**
+* **Freedom**
+ * **Speech:** using currency as a form of communication comparable to speech.
+ * **Expression:** using currencies to express different forms of value and trust.
+ * **Association:** easily joining or leaving contexts using a particular currency.
 
 ## Principles
 * **Abstraction**
