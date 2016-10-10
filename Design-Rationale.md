@@ -6,10 +6,11 @@
  * **HTTP** request-response protocol in a client-server model.
  * **REST** architectural style and hypermedia controls.
 * **Web Payments**
- * **402**:
+ * **402:**
 [402 Payment Required](https://www.w3.org/Protocols/rfc2616/rfc2616-sec10.html) (reserved for future use).
- * **W3C**:
+ * **W3C:**
 [Web Payments at the World Wide Web Consortium](https://www.w3.org/Payments/).
+ * **Ads:** blocking, [replacement](https://brave.com/about_ad_replacement.html) and alternative revenue models.
 * **Bitcoin Blockchain**
  * **Double-spending** prevention without a central authority.
  * **Proof-of-work** for providing security and immutability.
@@ -26,8 +27,8 @@
  * **The growth imperative** to avoid defaulting on the interest or going bankrupt.
 * **Mutual Credit Systems**
  * **Negative balances** as debts that cancel out against positive balances.
- * **On-demand issuance** limited by the caps on negative account balances.
- * **Self-regulating supply** that expands and contracts with no interest due.
+ * **On-demand issuance** enabled and constrained by negative balance limits.
+ * **Self-regulating supply** that expands and contracts without accruing interest.
 
 ## Philosophy
 * **Openness**
@@ -74,9 +75,9 @@
 ## Goals
 * **Decentralization**
  * **Technical**  
-Although the Bitcoin network is organizationally decentralized, it is still **logically centralized**. By contrast, the Web as an information space is both organizationally and **logically decentralized**. WebWallet inherently aims to resemble the latter, so that WebWallet providers can run independently and maintain their own state as any other web application.
+Although the Bitcoin network is organizationally decentralized, it is still **logically centralized**. By contrast, the Web as an _information space_ is both organizationally and **logically decentralized**. WebWallet inherently aims to resemble the latter, so that wallet applications can run independently and maintain their own state as any other web application.
  * **Operational**  
-Bitcoin is a decentralized currency because its transactions are processed without a central authority. However, the **currency issuance is centralized** in the mining process. WebWallet makes a trade-off to favor **decentralized issuance** over decentralized clearing, just like the web favors decentralized publishing over consensus-driven content curation.
+Bitcoin is a decentralized currency because its transactions are processed without a central authority. However, **currency issuance is centralized** in the mining process. WebWallet makes a trade-off to favor **decentralized issuance** over decentralized clearing, just like the Web favors decentralized publishing over consensus-driven content curation.
 * **Interoperability**
 * **Standardization**
 
