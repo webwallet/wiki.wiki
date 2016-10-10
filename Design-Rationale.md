@@ -26,8 +26,8 @@
  * **Perpetual inflation** needed to cover the interest not created with the principal.
  * **The growth imperative** to avoid defaulting on the interest or going bankrupt.
 * **Mutual Credit Systems**
- * **Negative balances** as debts that cancel out against positive balances.
- * **On-demand issuance** enabled and constrained by negative balance limits.
+ * **Negative balances** represent debts that cancel out against positive balances.
+ * **On-demand issuance** is enabled and constrained by negative balance limits.
  * **Self-regulating supply** that expands and contracts without accruing interest.
 
 ## Philosophy
@@ -41,7 +41,7 @@
  * **Device:**
 * **Permissionless**
  * **Issuance:** every issuer must have complete control over the issuance policy.
- * **Interaction:** sending requests should not require any previous authentication.
+ * **Interaction:** sending core requests should not require previous authentication.
  * **Innovation:** experimenting and building on top should be enabled by default.
 * **Neutrality**
  * **Origin:**
