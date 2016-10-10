@@ -15,7 +15,7 @@ WebWallet is **NOT**:
 - a decentralized, peer-to-peer network (but follows the client-server model).
 
 ## API Overview
-**Transactions** and **IOUs** are the building blocks of WebWallet. Most interactions involve either creating transaction records in response to IOUs (e.g. issuing a currency, transferring units) or reading values from existing records (e.g. check balance, transaction history). Accordingly, most API calls involve sending different payloads to the **/transaction** endpoint, or retrieving specific properties from a **/transaction/...** record.  
+**Transactions** and **IOUs** are the building blocks of WebWallet. Most interactions involve either creating transaction records in response to IOUs (e.g. issuing a currency, transferring units) or retrieving values from existing records (e.g. check balance, transaction history). Accordingly, most API calls involve sending different payloads to the **/transaction** endpoint, or requesting specific properties from a **/transaction/...** record.  
 
 ### Endpoints  
 - **/transaction**  
