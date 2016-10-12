@@ -4,7 +4,7 @@
 * **World Wide Web**
  * **URLs** for naming and addressing in an information space.
  * **HTTP** request-response protocol in a client-server model.
- * **REST** architectural style and hypermedia controls.
+ * **REST** architectural style and hypermedia-driven constraint.
 * **Web Payments**
  * **402:**
 [402 Payment Required](https://www.w3.org/Protocols/rfc2616/rfc2616-sec10.html) (reserved for future use).
@@ -36,9 +36,9 @@
  * **Access:** raw data and core functionality should be exposed for direct access.
  * **Publishing:** launching currencies and wallet applications must be royalty-free.
 * **Ubiquity**
- * **Time:**
- * **Location:**
- * **Device:**
+ * **Time:** currency should have no concept of business days or operating hours.
+ * **Location:** must be reachable everywhere without geographical restrictions.
+ * **Device:** computing can occur on any platform with support for cryptography.
 * **Permissionless**
  * **Issuance:** every issuer must have complete control over the issuance policy.
  * **Interaction:** sending core requests should not require previous authentication.
