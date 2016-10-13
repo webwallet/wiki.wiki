@@ -4,7 +4,7 @@
 * **World Wide Web**
  * **URLs** for naming and addressing in an information space.
  * **HTTP** request-response protocol in a client-server model.
- * **REST** architectural style and hypermedia-driven constraint.
+ * **REST** architectural style and [hypertext-driven constraint](http://roy.gbiv.com/untangled/2008/rest-apis-must-be-hypertext-driven).
 * **Web Payments**
  * **402:**
 [402 Payment Required](https://www.w3.org/Protocols/rfc2616/rfc2616-sec10.html) (reserved for future use).
@@ -32,9 +32,9 @@
 
 ## Philosophy
 * **Openness**
- * **Source:** code must be available to be copied, studied, modified, shared and run.
+ * **Source:** code must be available to be copied, read, modified, shared and run.
  * **Access:** raw data and core functionality should be exposed for direct access.
- * **Publishing:** launching currencies and wallet applications must be royalty-free.
+ * **Publishing:** any participant must be able to launch a currency, royalty-free.
 * **Ubiquity**
  * **Time:** currency should have no concept of business days or operating hours.
  * **Location:** must be reachable everywhere without geographical restrictions.
@@ -44,9 +44,9 @@
  * **Interaction:** sending core requests should not require previous authentication.
  * **Innovation:** experimenting and building on top should be enabled by default.
 * **Neutrality**
- * **Origin:**
- * **Content:**
- * **Purpose:**
+ * **Origin:** no distinction should be made to favor or obstruct any currency issuer.
+ * **Content:** all addresses, currencies and transactions must be treated equally.
+ * **Purpose:** currencies must be censorship resistant regardless of their purpose.
 * **Freedom**
  * **Speech:** using currency as a form of communication comparable to speech.
  * **Expression:** using currencies to express different forms of value and trust.
