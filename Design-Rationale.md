@@ -42,7 +42,7 @@
 * **Permissionless**
  * **Issuance:** every issuer must have complete control over the issuance policy.
  * **Interaction:** sending core requests should not require previous authentication.
- * **Innovation:** experimenting and building on top should be enabled by default.
+ * **Innovation:** experimentation and integration with no bureaucratic procedures.
 * **Neutrality**
  * **Origin:** no distinction should be made to favor or obstruct any currency issuer.
  * **Content:** all addresses, currencies and transactions must be treated equally.
@@ -63,9 +63,12 @@
 * **Publicly Auditable**
 
 ## Constraints
-* **Zero Sum Arithmetic**
-* **Source Traceability**
-* **Supply Transparency**
+* **Zero Sum Arithmetic**  
+ (Double-entry bookkeeping)
+* **Source Traceability**  
+ (Genesis. Issuance. Mixing)
+* **Supply Transparency**  
+ (Units. Volume. Credit.)
 
 ## Choices
 * **IOU Clearing**
