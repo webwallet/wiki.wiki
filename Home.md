@@ -15,6 +15,19 @@ WebWallet is **NOT**:
 - a currency exchange service (though it supports multi-currency transactions).
 - a decentralized, peer-to-peer network (but follows the client-server model).
 
+WebWallet is:
+- a general-purpose, cryptographically-driven transaction processing tool for the Web.
+- a currency-agnostic accounting model for creating abstract units of measurement.
+- a specification for keeping accounts in logically decentralized information spaces.
+
+## Concepts
+- **IOU**  
+A cryptographically signed document that acknowledges a debt and authorizes a transaction to clear it.
+- **Transaction**  
+A document that describes operations on counters based on references to previous results and instructions to modify their values.
+- **Counter**  
+A data structure that contains properties of a numeric value, such as its unit of measurement and the constraints for modifying it.
+
 ## API Overview
 **Transactions** and **IOUs** are the building blocks of WebWallet. Most interactions involve either creating transaction records in response to IOUs (e.g. issuing currency, transferring units) or retrieving values from existing records (e.g. check balance, transaction history). Accordingly, most API calls involve sending different payloads to the **/transaction** endpoint, or requesting specific properties from a **/transaction/...** record.  
 
