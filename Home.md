@@ -24,7 +24,7 @@ WebWallet is:
 - **IOU**  
 A cryptographically signed document that acknowledges a debt and authorizes a transaction to clear it.
 - **Transaction**  
-A document that describes operations on number counters based on references to previous results and instructions to modify their values.
+A document that describes operations on numeric counters based on references to previous results and instructions to modify their values.
 - **Counter**  
 A data structure that contains properties of a numeric value, such as its unit of measurement and the constraints for modifying it.
 
