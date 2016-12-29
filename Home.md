@@ -16,9 +16,9 @@ WebWallet is **NOT**:
 - a decentralized, peer-to-peer network (but follows the client-server model).
 
 WebWallet is:
-- a general-purpose, cryptographically-driven transaction processing tool for the Web.
-- a currency-agnostic accounting model for creating abstract units of measurement.
-- a specification for keeping accounts in logically decentralized information spaces.
+- a currency-agnostic, cryptographically-driven transactional tool for the Web.
+- a general-purpose accounting model for creating abstract units of measurement.
+- a protocol for keeping accounts in logically decentralized information spaces.
 
 ## Concepts
 - **IOU**  
