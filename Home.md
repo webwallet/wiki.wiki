@@ -2,7 +2,7 @@
 
 ## Abstract
 
-WebWallet is an **API specification** for creating currencies on the Web. The specification is built around the concept of *information about debts* in the form of [IOUs](https://en.wikipedia.org/wiki/IOU), and defines a publicly auditable data model in which all state transitions are driven by cryptographically signed messages that solve hash puzzles.
+WebWallet is an **API specification** for cryptographic transactions on the Web. The specification is built around the concept of *information about debts* in the form of [IOUs](https://en.wikipedia.org/wiki/IOU), and defines a publicly auditable data model in which all state transitions are driven by cryptographically signed messages that solve hash puzzles.
 
 ## Disclaimer
 
@@ -12,7 +12,7 @@ WebWallet is **NOT**:
 - a blockchain like Ethereum's (though it uses the data structure internally).
 - a platform for issuing assets (but a convention for keeping track of liabilities).
 - a payment method like $£€¥₩ Pay/Wallet (but it can be used to build them).
-- a currency exchange service (though it supports multi-currency transactions).
+- a currency exchange service (though it supports multivariate transactions).
 - a decentralized, peer-to-peer network (but follows the client-server model).
 
 WebWallet is:
@@ -29,7 +29,7 @@ A document that describes operations on numeric counters based on references to 
 A data structure that contains properties of a numeric value, such as its unit of measurement and the constraints for modifying it.
 
 ## API Overview
-**Transactions** and **IOUs** are the building blocks of WebWallet. Most interactions involve either creating transaction records in response to IOUs (e.g. issuing currency, transferring units) or retrieving values from existing records (e.g. check balance, transaction history). Accordingly, most API calls involve sending different payloads to the **/transaction** endpoint, or requesting specific properties from a **/transaction/...** record.  
+**Transactions** and **IOUs** are the building blocks of WebWallet. Most operations involve either creating transaction records in response to IOUs (e.g. defining units, modifying counts) or retrieving values from existing records (e.g. check balance, transaction history). Accordingly, most API calls involve sending different payloads to the **/transaction** endpoint, or requesting specific properties from a **/transaction/...** record.  
 
 ### Endpoints  
 - **/transaction**  
@@ -48,7 +48,7 @@ A data structure that contains properties of a numeric value, such as its unit o
 ### Payloads  
 - **IOUs**  
  * **Identifier**: cryptographic hash (algorithm, type, value).
- * **Instructions**: transaction source, destination, amount, currency.
+ * **Instructions**: transaction source, destination, amount, unit.
  * **Authorization**: digital signatures (algorithm, value, public keys).
 
 ### Interactions
