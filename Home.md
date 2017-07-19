@@ -1,5 +1,7 @@
 # WebWallet Wiki
 
+
+
 ## Abstract
 
 WebWallet is an **API specification** for digital currencies on the Web. The specification is built around the concept of *information about debts* in the form of [IOUs](https://en.wikipedia.org/wiki/IOU), and defines a publicly auditable data model in which all state transitions are driven by cryptographically signed messages that solve hash puzzles.
@@ -20,37 +22,7 @@ WebWallet is:
 - a general-purpose accounting model for creating abstract units of measurement.
 - a protocol for keeping accounts in logically decentralized information spaces.
 
-## Concepts
-- **IOU**  
-A cryptographically signed document that acknowledges a debt and authorizes a transaction to clear it.
-- **Transaction**  
-A document that describes operations on numeric counters based on references to previous results and instructions to modify their values.
-- **Counter**  
-A data structure that contains properties of a numeric value, such as its unit of measurement and the constraints for modifying it.
-
-## API Overview
-**Transactions** and **IOUs** are the building blocks of WebWallet. Most operations involve either creating transaction records in response to IOUs (e.g. defining units, modifying counts) or retrieving values from existing records (e.g. check balance, transaction history). Accordingly, most API calls involve sending different payloads to the **/transaction** endpoint, or requesting specific properties from a **/transaction/...** record.  
-
-### Endpoints  
-- **/transaction**  
-    ```
-    POST /transaction HTTP/1.1
-    Host: wallet.example.com
-    Body: {IOU}
-    ```  
-
-- **/transaction/...**
-    ```
-    GET /transaction/... HTTP/1.1
-    Host: wallet.example.com
-    ```  
-
-### Payloads  
-- **IOUs**  
- * **Identifier**: cryptographic hash (algorithm, type, value).
- * **Instructions**: transaction source, destination, amount, unit.
- * **Authorization**: digital signatures (algorithm, value, public keys).
-
-### Interactions
-
 ## Getting Started
+- [Design Rationale](https://webwallet.gitbooks.io/design/)
+- [API Specification](https://webwallet.gitbooks.io/api/)
+- API Reference
